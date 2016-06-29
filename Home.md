@@ -1,5 +1,5 @@
 #Project-E-Manager
-This project aims to create a command line program for funds in a particular year. The idea is to manage your expenses on a weekly basis instead of spending heavily in the first half and then living like a pauper in the second.
+This project aims to create a command line program for pocket money in a particular month. The idea is to manage your expenses on a weekly basis instead of spending heavily in the first half and then living like a pauper in the second.
 
 ##Features of the Application
 1. Initially the ‘Pocket Money’ for the entire money will be given before the first day of the month.
@@ -18,8 +18,3 @@ iii. Low spending week (1 week) – 15% of the budget
 Example: If the user has spent ₹3000 in a LS week(Week 1) where s/he had to spend ₹1500 and a HS week(₹3500) is scheduled at Week 3, then ₹1500 will be deducted from the HS week and 5%(i.e. ₹100 from the remaining ₹2000) will be deducted as well.
 
 6. Cash remaining at the end of the week should be added to the savings account at the end of the week.  
-
- ##Versions Of the Application
-
-v0.1 Memory life of only one month. Accounts can be added for a validity of a month and then at the end of the month the account will display the amount of money in the savings account of the applicant.
-
