@@ -4,6 +4,13 @@
 
 1. June 29, 2016 
 
-*  Project initiated.
+* Project initiated.
 * README created.
-* Task Schedule Created.
+* Task Schedule created.
+* Base code added.
+* Adding account created.
+* Edit account created.
+* Admin and client work done.
+* Libraries for Random Password Generator and Time input from Computer taken.
+
+2. June 30, 2016
